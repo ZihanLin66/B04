@@ -28,3 +28,32 @@ _stages/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Datasets, generated outputs and checkpoints
+data/
+datasets/
+outputs/
+checkpoints/
+merged_runs/
+*.npy
+*.npz
+*.pt
+*.pth
+*.joblib
+*.pkl
+初赛数据*.csv
+
+# Local test artifacts
+test_results/
+test_outputs/
+coverage.xml
+.coverage
+htmlcov/
+
+# Bundled inference model required for running the pipeline
+!b04merge/type_recognition/model.pt
