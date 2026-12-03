@@ -1,0 +1,14 @@
+* text=auto
+
+*.py text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.csv text eol=lf
+
+# Model weights and other binaries
+*.pt binary
+*.npy binary
+*.npz binary
+*.png binary
+*.jpg binary

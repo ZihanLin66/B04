@@ -1,0 +1,8 @@
+# Chapters 1 and 3 (sorting, working mode)
+numpy>=2.1
+pandas>=2.2
+scipy>=1.15
+
+# Chapter 2 (type recognition) additionally needs PyTorch. Install the wheel
+# matching your CUDA driver; CPU-only works too.
+# torch>=2.10
